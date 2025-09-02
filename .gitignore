@@ -1,0 +1,37 @@
+# Archivos y directorios de JetBrains (CLion, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Directorios de compilación de CMake
+cmake-build-*/
+
+# Archivos temporales de CMake
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+
+# Binarios y ejecutables
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.a
+*.lib
+
+# Archivos de depuración
+*.log
+*.gz
+*.swp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
